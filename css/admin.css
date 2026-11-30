@@ -1,0 +1,23 @@
+/* MÓDULO 8 — PAINEL ADMINISTRATIVO (Aluno 8) */
+
+.titulo-admin { background: linear-gradient(120deg, var(--cor-texto), #334155); }
+
+.cards-resumo { display: grid; gap: var(--esp-3); grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.card-resumo { display: flex; flex-direction: column; gap: 2px; padding: var(--esp-3); }
+.card-resumo span { font-size: 1.5rem; }
+.card-resumo strong { font-size: 1.8rem; color: var(--cor-principal); line-height: 1.1; }
+.card-resumo small { color: var(--cor-texto-suave); }
+
+.tabela-rolagem { border: 1px solid var(--cor-borda); border-radius: var(--raio); box-shadow: var(--sombra); }
+.tabela td.acoes { display: table-cell; white-space: nowrap; }
+.tabela td.acoes .btn { margin-right: var(--esp-1); }
+.interruptor { cursor: pointer; display: inline-flex; gap: var(--esp-1); align-items: center; }
+.interruptor input { accent-color: var(--cor-secundaria); width: 18px; height: 18px; }
+
+.status-admin { background: #EDE9FE; color: #6D28D9; }
+.status-cliente { background: var(--cor-principal-clara); color: var(--cor-principal); }
+.status-comerciante { background: #FEF3C7; color: #92400E; }
+.status-aberta { background: #FEE2E2; color: var(--cor-erro); }
+.status-resolvida { background: #DCFCE7; color: var(--cor-sucesso); }
+
+.rodape-admin { justify-content: flex-end; }

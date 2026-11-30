@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar — Promoções SLS</title>
+  <link rel="icon" href="../img/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/usuario.css">
+</head>
+<!-- MÓDULO 7 — LOGIN (Aluno 7) -->
+<body data-base="../" data-pagina="conta">
+
+  <main class="pagina-acesso">
+    <div class="caixa caixa-acesso">
+      <h1>Entrar</h1>
+      <p class="dica">Acesse sua conta para salvar favoritos e gerenciar promoções.</p>
+
+      <form id="form-login" class="formulario mt-4" novalidate>
+        <div class="campo">
+          <label for="email">E-mail <span class="obrigatorio">*</span></label>
+          <input type="email" id="email" required autocomplete="email">
+        </div>
+        <div class="campo">
+          <label for="senha">Senha <span class="obrigatorio">*</span></label>
+          <div class="campo-senha">
+            <input type="password" id="senha" required autocomplete="current-password">
+            <button type="button" class="ver-senha" data-ver-senha="senha" aria-label="Mostrar senha">👁️</button>
+          </div>
+        </div>
+        <div id="erro-login" class="alerta alerta-erro oculto" role="alert"></div>
+        <button type="submit" class="btn btn-primario btn-bloco">Entrar</button>
+      </form>
+
+      <p class="texto-centro mt-4">Ainda não tem conta? <a href="cadastro.html">Cadastre-se</a></p>
+
+      <div class="alerta alerta-info mt-4">
+        <strong>Contas de demonstração</strong><br>
+        Cliente: maria@email.com / 123456<br>
+        Comerciante: joao@modaeestilo.com / 123456<br>
+        Administrador: admin@sls.com / admin123
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/componentes.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/usuario.js"></script>
+</body>
+</html>

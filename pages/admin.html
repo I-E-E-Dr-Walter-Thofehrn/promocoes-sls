@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Administrativo — Promoções SLS</title>
+  <link rel="icon" href="../img/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<!-- MÓDULO 8 — ADMINISTRAÇÃO (Aluno 8) -->
+<body data-base="../" data-pagina="admin">
+
+  <main>
+    <section class="titulo-pagina titulo-admin">
+      <div class="container">
+        <p class="migalhas"><a href="../index.html">Início</a> › Administração</p>
+        <h1>PAINEL ADMINISTRATIVO</h1>
+        <p>Gerencie usuários, estabelecimentos, promoções, categorias e denúncias.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+
+        <!-- Sem permissão -->
+        <div id="sem-acesso" class="caixa texto-centro oculto">
+          <h2>🔒 Acesso restrito</h2>
+          <p class="mt-3">Esta área é exclusiva para administradores.</p>
+          <a class="btn btn-primario mt-4" href="login.html?voltar=admin.html">Entrar como administrador</a>
+          <p class="dica mt-3">Demonstração: admin@sls.com / admin123</p>
+        </div>
+
+        <!-- Painel -->
+        <div id="painel-admin" class="oculto">
+          <div class="cards-resumo" id="resumo"></div>
+
+          <div class="abas mt-4" role="tablist">
+            <button class="aba ativa" data-aba="usuarios" role="tab">👥 Usuários</button>
+            <button class="aba" data-aba="estabelecimentos" role="tab">🏪 Estabelecimentos</button>
+            <button class="aba" data-aba="promocoes" role="tab">🏷️ Promoções</button>
+            <button class="aba" data-aba="categorias" role="tab">🗂️ Categorias</button>
+            <button class="aba" data-aba="denuncias" role="tab">⚠️ Denúncias</button>
+          </div>
+
+          <div class="painel-aba ativo" id="aba-usuarios"><div class="tabela-rolagem" id="tabela-usuarios"></div></div>
+          <div class="painel-aba" id="aba-estabelecimentos"><div class="tabela-rolagem" id="tabela-estabelecimentos"></div></div>
+          <div class="painel-aba" id="aba-promocoes"><div class="tabela-rolagem" id="tabela-promocoes"></div></div>
+          <div class="painel-aba" id="aba-categorias"><div class="tabela-rolagem" id="tabela-categorias"></div></div>
+          <div class="painel-aba" id="aba-denuncias"><div class="tabela-rolagem" id="tabela-denuncias"></div></div>
+
+          <div class="acoes mt-4 rodape-admin">
+            <button class="btn btn-contorno btn-pequeno" id="restaurar">↺ Restaurar dados de demonstração</button>
+            <button class="btn btn-contorno btn-pequeno" id="sair-admin">🚪 Sair</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/componentes.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

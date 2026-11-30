@@ -1,0 +1,31 @@
+/* MÓDULO 3 — ESTABELECIMENTOS (Aluno 3) */
+
+.barra-estab { max-width: 420px; margin-bottom: var(--esp-3); }
+
+.perfil-topo {
+  background: linear-gradient(120deg, var(--cor-principal), var(--cor-principal-escura));
+  color: var(--cor-branco); padding: var(--esp-5) 0;
+}
+.perfil-cabecalho { display: flex; gap: var(--esp-4); align-items: center; }
+.perfil-logo {
+  width: 120px; height: 120px; border-radius: var(--raio);
+  border: 4px solid var(--cor-branco); box-shadow: var(--sombra-forte); flex-shrink: 0;
+}
+.perfil-cabecalho h1 { font-size: 2rem; margin: var(--esp-1) 0; }
+.perfil-cabecalho p { opacity: .92; max-width: 640px; }
+.etiqueta-clara { background: rgba(255, 255, 255, .2); color: var(--cor-branco); }
+
+.perfil-grade { display: grid; grid-template-columns: 340px 1fr; gap: var(--esp-5); align-items: start; }
+.perfil-grade .grade { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.perfil-info h2 { font-size: 1.2rem; margin-bottom: var(--esp-3); }
+.perfil-info h3 { font-size: 1rem; margin: var(--esp-4) 0 var(--esp-2); }
+.perfil-info .lista-info { color: var(--cor-texto); gap: var(--esp-2); }
+
+@media (max-width: 900px) {
+  .perfil-grade { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .perfil-cabecalho { flex-direction: column; align-items: start; }
+  .perfil-logo { width: 90px; height: 90px; }
+  .perfil-cabecalho h1 { font-size: 1.5rem; }
+}

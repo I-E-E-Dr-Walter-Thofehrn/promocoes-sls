@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busca — Promoções SLS</title>
+  <link rel="icon" href="../img/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/busca.css">
+</head>
+<!-- MÓDULO 4 — BUSCA E FILTROS (Aluno 4) -->
+<body data-base="../" data-pagina="busca">
+
+  <main>
+    <section class="titulo-pagina">
+      <div class="container">
+        <p class="migalhas"><a href="../index.html">Início</a> › Busca</p>
+        <h1>Buscar promoções</h1>
+        <form class="busca-principal" id="form-busca" role="search">
+          <label for="q" class="sr-only">O que você está procurando?</label>
+          <input type="search" id="q" name="q" placeholder="🔎 O que você está procurando?" autocomplete="off">
+        </form>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container busca-layout">
+
+        <!-- Filtros -->
+        <aside class="caixa filtros" aria-label="Filtros">
+          <div class="filtros-topo">
+            <h2>Filtros</h2>
+            <button type="button" class="btn btn-contorno btn-pequeno" id="limpar">Limpar</button>
+          </div>
+
+          <form id="form-filtros" class="formulario">
+            <div class="campo">
+              <label for="categoria">Categoria</label>
+              <select id="categoria" name="categoria">
+                <option value="">Todas</option>
+              </select>
+            </div>
+
+            <fieldset class="campo">
+              <legend>Preço (R$)</legend>
+              <div class="linha-preco">
+                <input type="number" id="preco-min" name="precoMin" placeholder="Mínimo" min="0" step="0.01" aria-label="Preço mínimo">
+                <input type="number" id="preco-max" name="precoMax" placeholder="Máximo" min="0" step="0.01" aria-label="Preço máximo">
+              </div>
+            </fieldset>
+
+            <fieldset class="campo">
+              <legend>Desconto</legend>
+              <label class="opcao"><input type="radio" name="desconto" value="0" checked> Todos</label>
+              <label class="opcao"><input type="radio" name="desconto" value="10"> 10% ou mais</label>
+              <label class="opcao"><input type="radio" name="desconto" value="20"> 20% ou mais</label>
+              <label class="opcao"><input type="radio" name="desconto" value="30"> 30% ou mais</label>
+              <label class="opcao"><input type="radio" name="desconto" value="50"> 50% ou mais</label>
+            </fieldset>
+          </form>
+        </aside>
+
+        <!-- Resultados -->
+        <div>
+          <div class="barra-resultados">
+            <p id="total-resultados" aria-live="polite"></p>
+            <div class="campo campo-linha">
+              <label for="ordenar">Ordenar por:</label>
+              <select id="ordenar">
+                <option value="recentes">Mais recentes</option>
+                <option value="desconto">Maior desconto</option>
+                <option value="menor">Menor preço</option>
+                <option value="maior">Maior preço</option>
+              </select>
+            </div>
+          </div>
+          <div class="grade" id="resultados"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/componentes.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/busca.js"></script>
+</body>
+</html>

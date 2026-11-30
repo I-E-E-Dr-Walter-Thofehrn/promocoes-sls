@@ -1,41 +1,121 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Promoções SLS</title>
-    <link rel="stylesheet" href="css/geral.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Promoções SLS: as melhores ofertas do comércio local em um só lugar.">
+  <title>Promoções SLS — Início</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
-    <header>
-        <h1>Promoções SLS</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="pages/promocoes.html">Promoções</a></li>
-                <li><a href="pages/estabelecimentos.html">Estabelecimentos</a></li>
-                <li><a href="pages/busca.html">Busca</a></li>
-                <li><a href="pages/mapa.html">Mapa</a></li>
-                <li><a href="pages/destaques.html">Destaques</a></li>
-                <li><a href="pages/area-comerciante.html">Área do Comerciante</a></li>
-                <li><a href="pages/minha-conta.html">Minha Conta</a></li>
-                <li><a href="pages/sobre.html">Sobre</a></li>
-                <li><a href="pages/contato.html">Contato</a></li>
-            </ul>
-        </nav>
-    </header>
+<!-- MÓDULO 1 — PÁGINA INICIAL (Aluno 1) -->
+<body data-base="" data-pagina="inicio">
 
-    <main>
-        <section class="card">
-            <h2>Bem-vindo ao Promoções SLS</h2>
-            <p>Encontre as melhores ofertas da cidade!</p>
-            <button class="btn-success">Ver Ofertas</button>
-            <button class="btn-error">Cancelar</button>
-        </section>
-    </main>
+  <main>
+    <!-- Banner principal com campo de pesquisa -->
+    <section class="banner">
+      <div class="container banner-conteudo">
+        <div class="banner-texto">
+          <span class="banner-selo">🔥 Ofertas atualizadas toda semana</span>
+          <h1>As melhores promoções do comércio de <span>São Lourenço do Sul</span></h1>
+          <p>Encontre descontos em mercados, restaurantes, lojas e serviços perto de você.</p>
 
-    <footer>
-        <p>&copy; 2026 Promoções SLS. Todos os direitos reservados.</p>
-    </footer>
+          <form class="busca-banner" action="pages/busca.html" method="get" role="search">
+            <label for="busca-inicio" class="sr-only">O que você está procurando?</label>
+            <input type="search" id="busca-inicio" name="q" placeholder="🔎 O que você está procurando?">
+            <button type="submit" class="btn btn-secundario">Buscar</button>
+          </form>
+
+          <div class="banner-numeros">
+            <div><strong id="total-promocoes">0</strong><span>promoções ativas</span></div>
+            <div><strong id="total-estabelecimentos">0</strong><span>estabelecimentos</span></div>
+            <div><strong id="maior-desconto">0%</strong><span>maior desconto</span></div>
+          </div>
+        </div>
+        <div class="banner-ilustracao" aria-hidden="true">
+          <div class="cupom">
+            <span>CUPOM</span>
+            <strong>até 50% OFF</strong>
+            <small>no comércio local</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorias -->
+    <section class="secao">
+      <div class="container">
+        <div class="secao-titulo">
+          <div>
+            <h2>Categorias</h2>
+            <p>Escolha uma categoria e veja as ofertas.</p>
+          </div>
+          <a href="pages/promocoes.html">Ver todas →</a>
+        </div>
+        <div class="grade-categorias" id="lista-categorias"></div>
+      </div>
+    </section>
+
+    <!-- Promoções em destaque -->
+    <section class="secao secao-clara">
+      <div class="container">
+        <div class="secao-titulo">
+          <div>
+            <h2>Promoções em destaque</h2>
+            <p>As ofertas mais procuradas da semana.</p>
+          </div>
+          <a href="pages/destaques.html">Ver destaques →</a>
+        </div>
+        <div class="grade" id="lista-destaques"></div>
+      </div>
+    </section>
+
+    <!-- Chamada para o mapa -->
+    <section class="secao">
+      <div class="container">
+        <div class="chamada chamada-mapa">
+          <div>
+            <h2>📍 Veja as ofertas no mapa</h2>
+            <p>Descubra os estabelecimentos mais perto de você e as promoções de cada um.</p>
+          </div>
+          <a class="btn btn-claro" href="pages/mapa.html">Abrir mapa</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estabelecimentos -->
+    <section class="secao secao-clara">
+      <div class="container">
+        <div class="secao-titulo">
+          <div>
+            <h2>Estabelecimentos parceiros</h2>
+            <p>Conheça quem está oferecendo descontos.</p>
+          </div>
+          <a href="pages/estabelecimentos.html">Ver todos →</a>
+        </div>
+        <div class="grade" id="lista-estabelecimentos"></div>
+      </div>
+    </section>
+
+    <!-- Chamada para comerciantes -->
+    <section class="secao">
+      <div class="container">
+        <div class="chamada chamada-comerciante">
+          <div>
+            <h2>🏪 Você tem um comércio?</h2>
+            <p>Cadastre sua empresa gratuitamente e divulgue suas promoções para toda a cidade.</p>
+          </div>
+          <a class="btn btn-primario" href="pages/comerciante.html">Cadastrar minha empresa</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/dados.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/componentes.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

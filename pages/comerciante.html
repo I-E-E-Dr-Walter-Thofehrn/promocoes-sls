@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Área do Comerciante — Promoções SLS</title>
+  <link rel="icon" href="../img/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/comerciante.css">
+</head>
+<!-- MÓDULO 6 — ÁREA DO COMERCIANTE (Aluno 6) -->
+<body data-base="../" data-pagina="comerciante">
+
+  <main>
+    <section class="titulo-pagina">
+      <div class="container">
+        <p class="migalhas"><a href="../index.html">Início</a> › Área do Comerciante</p>
+        <h1>Área do Comerciante</h1>
+        <p>Cadastre sua empresa e divulgue suas promoções gratuitamente.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+
+        <!-- 1) Boas-vindas (quem ainda não tem empresa) -->
+        <div id="boas-vindas" class="oculto">
+          <div class="vantagens">
+            <div class="caixa"><span>📣</span><h3>Divulgação grátis</h3><p>Suas ofertas aparecem para toda a cidade.</p></div>
+            <div class="caixa"><span>📍</span><h3>No mapa</h3><p>Clientes encontram sua loja pelo mapa de ofertas.</p></div>
+            <div class="caixa"><span>⚡</span><h3>Rápido</h3><p>Cadastre uma promoção em menos de 2 minutos.</p></div>
+          </div>
+          <div class="acoes mt-4" id="acoes-boas-vindas">
+            <button class="btn btn-primario" id="btn-iniciar-cadastro">Cadastrar minha empresa</button>
+            <a class="btn btn-contorno" href="login.html?voltar=comerciante.html">Já tenho cadastro — Entrar</a>
+          </div>
+          <p class="dica mt-3">Demonstração: entre com <strong>joao@modaeestilo.com</strong> e senha <strong>123456</strong>.</p>
+        </div>
+
+        <!-- 2) Abas do comerciante -->
+        <div id="area-empresa" class="oculto">
+          <div class="abas" role="tablist">
+            <button class="aba ativa" data-aba="painel" role="tab">📊 Painel</button>
+            <button class="aba" data-aba="promocao" role="tab">➕ Nova promoção</button>
+            <button class="aba" data-aba="empresa" role="tab">🏪 Dados da empresa</button>
+          </div>
+
+          <!-- PAINEL -->
+          <div class="painel-aba ativo" id="aba-painel">
+            <div class="painel-cabecalho caixa">
+              <div>
+                <span class="dica">MINHA EMPRESA</span>
+                <h2 id="painel-nome-empresa">—</h2>
+                <a id="link-perfil" href="#">Ver página pública →</a>
+              </div>
+              <button class="btn btn-secundario" id="btn-nova-promocao">+ NOVA PROMOÇÃO</button>
+            </div>
+            <div class="estatisticas mt-4">
+              <div class="caixa"><strong id="stat-total">0</strong><span>promoções ativas</span></div>
+              <div class="caixa"><strong id="stat-desconto">0%</strong><span>desconto médio</span></div>
+              <div class="caixa"><strong id="stat-vence">—</strong><span>próximo vencimento</span></div>
+            </div>
+            <h3 class="mt-4">Minhas promoções</h3>
+            <div class="lista-minhas mt-3" id="minhas-promocoes"></div>
+          </div>
+
+          <!-- NOVA / EDITAR PROMOÇÃO -->
+          <div class="painel-aba" id="aba-promocao">
+            <div class="caixa form-largura">
+              <h2 id="titulo-form-promocao">Cadastrar promoção</h2>
+              <p class="dica">Campos com <span class="obrigatorio">*</span> são obrigatórios.</p>
+              <form id="form-promocao" class="formulario mt-3" novalidate>
+                <input type="hidden" id="promo-id">
+                <div class="campo">
+                  <label for="produto">Produto <span class="obrigatorio">*</span></label>
+                  <input type="text" id="produto" required maxlength="80" placeholder="Ex.: Tênis esportivo">
+                </div>
+                <div class="campo">
+                  <label for="promo-descricao">Descrição <span class="obrigatorio">*</span></label>
+                  <textarea id="promo-descricao" required maxlength="400" placeholder="Detalhes, tamanhos, condições..."></textarea>
+                </div>
+                <div class="linha-form">
+                  <div class="campo">
+                    <label for="preco-normal">Preço normal (R$) <span class="obrigatorio">*</span></label>
+                    <input type="number" id="preco-normal" required min="0.01" step="0.01" placeholder="299.90">
+                  </div>
+                  <div class="campo">
+                    <label for="preco-promocional">Preço promocional (R$) <span class="obrigatorio">*</span></label>
+                    <input type="number" id="preco-promocional" required min="0.01" step="0.01" placeholder="199.90">
+                  </div>
+                  <div class="campo">
+                    <label>Desconto</label>
+                    <input type="text" id="preview-desconto" readonly value="—" tabindex="-1">
+                  </div>
+                </div>
+                <div class="linha-form">
+                  <div class="campo">
+                    <label for="promo-categoria">Categoria <span class="obrigatorio">*</span></label>
+                    <select id="promo-categoria" required><option value="">Selecione</option></select>
+                  </div>
+                  <div class="campo">
+                    <label for="data-inicial">Data inicial <span class="obrigatorio">*</span></label>
+                    <input type="date" id="data-inicial" required>
+                  </div>
+                  <div class="campo">
+                    <label for="data-final">Data final <span class="obrigatorio">*</span></label>
+                    <input type="date" id="data-final" required>
+                  </div>
+                </div>
+                <div class="campo">
+                  <label for="imagem">Imagem</label>
+                  <input type="file" id="imagem" accept="image/*">
+                  <small class="dica">Opcional. JPG ou PNG de até 300 KB. Sem imagem, usamos a ilustração da categoria.</small>
+                  <img id="preview-imagem" class="preview-imagem oculto" alt="Pré-visualização da imagem">
+                </div>
+                <div class="acoes">
+                  <button type="submit" class="btn btn-primario">Salvar promoção</button>
+                  <button type="button" class="btn btn-contorno" id="cancelar-promocao">Cancelar</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- DADOS DA EMPRESA (edição) — o formulário é inserido aqui pelo JavaScript -->
+          <div class="painel-aba" id="aba-empresa"></div>
+        </div>
+
+        <!-- 3) Cadastro de empresa -->
+        <div id="cadastro-empresa" class="oculto">
+          <div class="caixa form-largura">
+            <h2 id="titulo-form-empresa">Cadastro da empresa</h2>
+            <p class="dica">Campos com <span class="obrigatorio">*</span> são obrigatórios.</p>
+            <form id="form-empresa" class="formulario mt-3" novalidate>
+              <div class="campo">
+                <label for="empresa-nome">Nome da empresa <span class="obrigatorio">*</span></label>
+                <input type="text" id="empresa-nome" required maxlength="80">
+              </div>
+              <div class="linha-form">
+                <div class="campo">
+                  <label for="cnpj">CNPJ <span class="obrigatorio">*</span></label>
+                  <input type="text" id="cnpj" required inputmode="numeric" placeholder="00.000.000/0000-00" maxlength="18">
+                </div>
+                <div class="campo">
+                  <label for="empresa-categoria">Categoria <span class="obrigatorio">*</span></label>
+                  <select id="empresa-categoria" required><option value="">Selecione</option></select>
+                </div>
+              </div>
+              <div class="campo">
+                <label for="endereco">Endereço <span class="obrigatorio">*</span></label>
+                <input type="text" id="endereco" required placeholder="Rua, número - Bairro">
+              </div>
+              <div class="linha-form">
+                <div class="campo">
+                  <label for="telefone">Telefone <span class="obrigatorio">*</span></label>
+                  <input type="tel" id="telefone" required placeholder="(53) 3251-0000" maxlength="15">
+                </div>
+                <div class="campo">
+                  <label for="whatsapp">WhatsApp</label>
+                  <input type="tel" id="whatsapp" placeholder="(53) 99999-0000" maxlength="15">
+                </div>
+                <div class="campo">
+                  <label for="instagram">Instagram</label>
+                  <input type="text" id="instagram" placeholder="@minhaloja">
+                </div>
+              </div>
+              <div class="campo">
+                <label for="horario">Horário de funcionamento</label>
+                <input type="text" id="horario" placeholder="Seg a Sex, 8h às 18h">
+              </div>
+              <div class="campo">
+                <label for="empresa-descricao">Descrição <span class="obrigatorio">*</span></label>
+                <textarea id="empresa-descricao" required maxlength="400" placeholder="Conte o que sua empresa oferece"></textarea>
+              </div>
+
+              <fieldset id="dados-acesso" class="dados-acesso">
+                <legend>Dados de acesso</legend>
+                <div class="linha-form">
+                  <div class="campo">
+                    <label for="acesso-email">E-mail <span class="obrigatorio">*</span></label>
+                    <input type="email" id="acesso-email" required>
+                  </div>
+                  <div class="campo">
+                    <label for="acesso-senha">Senha <span class="obrigatorio">*</span></label>
+                    <input type="password" id="acesso-senha" required minlength="6">
+                  </div>
+                </div>
+              </fieldset>
+
+              <div class="acoes">
+                <button type="submit" class="btn btn-primario">Salvar empresa</button>
+                <button type="button" class="btn btn-contorno" id="cancelar-empresa">Cancelar</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/componentes.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/comerciante.js"></script>
+</body>
+</html>

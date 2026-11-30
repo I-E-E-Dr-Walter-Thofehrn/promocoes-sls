@@ -1,0 +1,21 @@
+/* SOBRE e CONTATO (páginas institucionais) */
+
+.sobre-grade { display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--esp-4); }
+.sobre-grade h2 { margin-bottom: var(--esp-3); }
+.sobre-grade p + p { margin-top: var(--esp-3); }
+.valores { display: grid; gap: var(--esp-3); }
+.valores .caixa { padding: var(--esp-3); }
+.valores span, .membro span { font-size: 1.8rem; }
+.valores p { color: var(--cor-texto-suave); font-size: .9rem; }
+
+.equipe { display: grid; gap: var(--esp-3); grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.membro { display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--esp-1); padding: var(--esp-3); }
+.membro small { color: var(--cor-texto-suave); }
+
+.contato-grade { display: grid; grid-template-columns: 1.6fr 1fr; gap: var(--esp-4); align-items: start; }
+.contato-info h2 { font-size: 1.2rem; margin-bottom: var(--esp-3); }
+.contato-info .lista-info { font-size: .95rem; color: var(--cor-texto); gap: var(--esp-2); }
+
+@media (max-width: 800px) {
+  .sobre-grade, .contato-grade { grid-template-columns: 1fr; }
+}
