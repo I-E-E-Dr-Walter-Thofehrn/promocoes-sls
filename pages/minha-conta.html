@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha conta — Promoções SLS</title>
+  <link rel="icon" href="../img/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/usuario.css">
+</head>
+<!-- MÓDULO 7 — MINHA CONTA (Aluno 7) -->
+<body data-base="../" data-pagina="conta">
+
+  <main>
+    <section class="titulo-pagina">
+      <div class="container conta-topo">
+        <div class="avatar" id="avatar">?</div>
+        <div>
+          <p class="migalhas"><a href="../index.html">Início</a> › Minha conta</p>
+          <h1>MINHA CONTA</h1>
+          <p><strong>Nome:</strong> <span id="conta-nome"></span> · <strong>Usuário:</strong> <span id="conta-email"></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+        <div class="abas" role="tablist">
+          <button class="aba ativa" data-aba="favoritos" role="tab">❤️ Meus favoritos</button>
+          <button class="aba" data-aba="minhas" role="tab">🏷️ Minhas promoções</button>
+          <button class="aba" data-aba="config" role="tab">⚙️ Configurações</button>
+          <button class="aba aba-sair" id="sair" type="button">🚪 Sair</button>
+        </div>
+
+        <div class="painel-aba ativo" id="aba-favoritos">
+          <div class="grade" id="lista-favoritos"></div>
+        </div>
+
+        <div class="painel-aba" id="aba-minhas">
+          <div id="minhas-promocoes"></div>
+        </div>
+
+        <div class="painel-aba" id="aba-config">
+          <div class="caixa form-config">
+            <h2>Configurações da conta</h2>
+            <form id="form-config" class="formulario mt-3" novalidate>
+              <div class="campo">
+                <label for="cfg-nome">Nome <span class="obrigatorio">*</span></label>
+                <input type="text" id="cfg-nome" required maxlength="60">
+              </div>
+              <div class="campo">
+                <label for="cfg-email">E-mail (usuário)</label>
+                <input type="email" id="cfg-email" readonly>
+              </div>
+              <div class="campo">
+                <label for="cfg-senha">Nova senha</label>
+                <input type="password" id="cfg-senha" autocomplete="new-password" placeholder="Deixe em branco para manter">
+              </div>
+              <div class="campo">
+                <label for="cfg-confirmar">Confirmar nova senha</label>
+                <input type="password" id="cfg-confirmar" autocomplete="new-password">
+              </div>
+              <button type="submit" class="btn btn-primario">Salvar alterações</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/componentes.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/usuario.js"></script>
+</body>
+</html>

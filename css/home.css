@@ -1,0 +1,67 @@
+/* MÓDULO 1 — PÁGINA INICIAL (Aluno 1) */
+
+.banner {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(245, 158, 11, .35), transparent 40%),
+    linear-gradient(120deg, var(--cor-principal), var(--cor-principal-escura));
+  color: var(--cor-branco);
+  padding: var(--esp-7) 0;
+}
+.banner-conteudo { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--esp-5); align-items: center; }
+.banner-selo {
+  display: inline-block; background: rgba(255, 255, 255, .15); padding: 4px 14px;
+  border-radius: 999px; font-size: .85rem; margin-bottom: var(--esp-3);
+}
+.banner h1 { font-size: 2.6rem; margin-bottom: var(--esp-3); }
+.banner h1 span { color: var(--cor-secundaria); }
+.banner p { font-size: 1.1rem; opacity: .92; }
+
+.busca-banner {
+  display: flex; gap: var(--esp-2); margin-top: var(--esp-4);
+  background: var(--cor-branco); padding: 6px; border-radius: var(--raio); box-shadow: var(--sombra-forte);
+}
+.busca-banner input { flex: 1; border: none; padding: 10px 14px; font-size: 1rem; color: var(--cor-texto); min-width: 0; }
+.busca-banner input:focus { outline: none; }
+
+.banner-numeros { display: flex; gap: var(--esp-5); margin-top: var(--esp-5); flex-wrap: wrap; }
+.banner-numeros strong { display: block; font-size: 1.8rem; color: var(--cor-secundaria); }
+.banner-numeros span { font-size: .85rem; opacity: .9; }
+
+.banner-ilustracao { display: flex; justify-content: center; }
+.cupom {
+  background: var(--cor-secundaria); color: var(--cor-texto);
+  width: 280px; padding: var(--esp-5) var(--esp-4); border-radius: var(--raio);
+  text-align: center; transform: rotate(-6deg); box-shadow: var(--sombra-forte);
+  border: 3px dashed rgba(30, 41, 59, .35);
+}
+.cupom span { letter-spacing: 6px; font-weight: 600; }
+.cupom strong { display: block; font-size: 2.2rem; line-height: 1.1; margin: var(--esp-2) 0; }
+
+.secao-clara { background: var(--cor-branco); border-top: 1px solid var(--cor-borda); border-bottom: 1px solid var(--cor-borda); }
+
+.grade-categorias { display: grid; gap: var(--esp-3); grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+.categoria-item {
+  display: flex; flex-direction: column; align-items: center; gap: var(--esp-2);
+  background: var(--cor-branco); border: 1px solid var(--cor-borda); border-radius: var(--raio);
+  padding: var(--esp-4) var(--esp-2); color: var(--cor-texto); text-align: center;
+  font-weight: 500; font-size: .9rem; transition: .2s; box-shadow: var(--sombra);
+}
+.categoria-item:hover { border-color: var(--cor-principal); color: var(--cor-principal); text-decoration: none; transform: translateY(-3px); }
+.categoria-item .icone { font-size: 2rem; }
+.categoria-item small { color: var(--cor-texto-suave); font-weight: 400; }
+
+.chamada {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--esp-4);
+  padding: var(--esp-5); border-radius: var(--raio); flex-wrap: wrap;
+}
+.chamada h2 { font-size: 1.5rem; margin-bottom: var(--esp-1); }
+.chamada-mapa { background: linear-gradient(120deg, #0F766E, #0D9488); color: var(--cor-branco); }
+.chamada-comerciante { background: #FEF3C7; border: 1px solid #FCD34D; }
+
+@media (max-width: 800px) {
+  .banner { padding: var(--esp-6) 0; }
+  .banner-conteudo { grid-template-columns: 1fr; }
+  .banner-ilustracao { display: none; }
+  .banner h1 { font-size: 1.9rem; }
+  .busca-banner { flex-direction: column; }
+}

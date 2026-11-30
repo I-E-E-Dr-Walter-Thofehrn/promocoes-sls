@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estabelecimentos — Promoções SLS</title>
+  <link rel="icon" href="../img/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/estabelecimentos.css">
+</head>
+<!-- MÓDULO 3 — ESTABELECIMENTOS (Aluno 3) -->
+<body data-base="../" data-pagina="estabelecimentos">
+
+  <main>
+    <section class="titulo-pagina">
+      <div class="container">
+        <p class="migalhas"><a href="../index.html">Início</a> › Estabelecimentos</p>
+        <h1>Estabelecimentos</h1>
+        <p>Encontre os comércios parceiros e veja as promoções de cada um.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+        <div class="barra-estab">
+          <div class="campo">
+            <label for="busca-estab" class="sr-only">Buscar estabelecimento</label>
+            <input type="search" id="busca-estab" placeholder="🔎 Buscar pelo nome...">
+          </div>
+        </div>
+        <nav class="chips" id="filtro-estab" aria-label="Categorias de estabelecimentos"></nav>
+        <div class="grade" id="lista-estab"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/componentes.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/estabelecimentos.js"></script>
+</body>
+</html>

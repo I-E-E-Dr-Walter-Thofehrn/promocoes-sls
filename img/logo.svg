@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="16" fill="#2563EB"/>
+  <path d="M18 14h17l15 15-17 17-15-15z" fill="#F59E0B"/>
+  <circle cx="26" cy="22" r="4" fill="#2563EB"/>
+  <text x="32" y="56" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">SLS</text>
+</svg>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar conta — Promoções SLS</title>
+  <link rel="icon" href="../img/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/usuario.css">
+</head>
+<!-- MÓDULO 7 — CADASTRO DE USUÁRIO (Aluno 7) -->
+<body data-base="../" data-pagina="conta">
+
+  <main class="pagina-acesso">
+    <div class="caixa caixa-acesso">
+      <h1>Criar conta</h1>
+      <p class="dica">É grátis! Salve suas promoções favoritas e compartilhe com amigos.</p>
+
+      <form id="form-cadastro" class="formulario mt-4" novalidate>
+        <div class="campo">
+          <label for="nome">Nome <span class="obrigatorio">*</span></label>
+          <input type="text" id="nome" required autocomplete="name" maxlength="60">
+        </div>
+        <div class="campo">
+          <label for="email">E-mail <span class="obrigatorio">*</span></label>
+          <input type="email" id="email" required autocomplete="email">
+        </div>
+        <div class="campo">
+          <label for="senha">Senha <span class="obrigatorio">*</span></label>
+          <div class="campo-senha">
+            <input type="password" id="senha" required minlength="6" autocomplete="new-password">
+            <button type="button" class="ver-senha" data-ver-senha="senha" aria-label="Mostrar senha">👁️</button>
+          </div>
+          <small class="dica">Mínimo de 6 caracteres.</small>
+        </div>
+        <div class="campo">
+          <label for="confirmar">Confirmar senha <span class="obrigatorio">*</span></label>
+          <input type="password" id="confirmar" required autocomplete="new-password">
+        </div>
+        <button type="submit" class="btn btn-primario btn-bloco">Criar conta</button>
+      </form>
+
+      <p class="texto-centro mt-4">Já tem conta? <a href="login.html">Entrar</a></p>
+      <p class="texto-centro dica mt-3">É comerciante? <a href="comerciante.html">Cadastre sua empresa</a></p>
+    </div>
+  </main>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/componentes.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/usuario.js"></script>
+</body>
+</html>

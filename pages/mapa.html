@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa — Promoções SLS</title>
+  <link rel="icon" href="../img/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/mapa.css">
+</head>
+<!-- MÓDULO 5 — MAPA (Aluno 5) -->
+<body data-base="../" data-pagina="mapa">
+
+  <main>
+    <section class="titulo-pagina">
+      <div class="container">
+        <p class="migalhas"><a href="../index.html">Início</a> › Mapa</p>
+        <h1>Mapa de ofertas</h1>
+        <p>Clique em um ponto para ver as informações do estabelecimento.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+        <nav class="chips" id="filtro-mapa" aria-label="Filtrar pontos do mapa"></nav>
+
+        <div class="mapa-layout">
+          <div>
+            <!-- Protótipo: mapa ilustrativo (img/mapa-cidade.svg).
+                 Pode ser trocado por Leaflet/OpenStreetMap ou Google Maps. -->
+            <div class="mapa-area" id="mapa" role="region" aria-label="Mapa dos estabelecimentos"></div>
+            <p class="dica mt-3">* Mapa ilustrativo para o protótipo. As posições são aproximadas.</p>
+          </div>
+
+          <aside class="mapa-lateral">
+            <div class="caixa" id="info-estab">
+              <p class="dica">👆 Selecione um estabelecimento no mapa ou na lista abaixo.</p>
+            </div>
+            <ul class="lista-mapa" id="lista-mapa"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/componentes.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/mapa.js"></script>
+</body>
+</html>

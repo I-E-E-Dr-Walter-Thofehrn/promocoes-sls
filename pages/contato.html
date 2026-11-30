@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato — Promoções SLS</title>
+  <link rel="icon" href="../img/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/institucional.css">
+</head>
+<!-- CONTATO (página institucional) -->
+<body data-base="../" data-pagina="contato">
+
+  <main>
+    <section class="titulo-pagina">
+      <div class="container">
+        <p class="migalhas"><a href="../index.html">Início</a> › Contato</p>
+        <h1>Fale conosco</h1>
+        <p>Dúvidas, sugestões ou parcerias? Envie uma mensagem.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container contato-grade">
+        <div class="caixa">
+          <form id="form-contato" class="formulario" novalidate>
+            <div class="linha-form">
+              <div class="campo">
+                <label for="nome">Nome <span class="obrigatorio">*</span></label>
+                <input type="text" id="nome" required maxlength="60">
+              </div>
+              <div class="campo">
+                <label for="email">E-mail <span class="obrigatorio">*</span></label>
+                <input type="email" id="email" required>
+              </div>
+            </div>
+            <div class="campo">
+              <label for="assunto">Assunto <span class="obrigatorio">*</span></label>
+              <select id="assunto" required>
+                <option value="">Selecione</option>
+                <option>Dúvida</option>
+                <option>Sugestão</option>
+                <option>Quero anunciar minha empresa</option>
+                <option>Problema no site</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="mensagem">Mensagem <span class="obrigatorio">*</span></label>
+              <textarea id="mensagem" required maxlength="1000"></textarea>
+              <small class="dica"><span id="contador-mensagem">0</span>/1000 caracteres</small>
+            </div>
+            <div id="sucesso-contato" class="alerta alerta-sucesso oculto" role="status">
+              ✅ Mensagem enviada! Responderemos em até 2 dias úteis.
+            </div>
+            <button type="submit" class="btn btn-primario">Enviar mensagem</button>
+          </form>
+        </div>
+
+        <aside class="caixa contato-info">
+          <h2>Outros canais</h2>
+          <ul class="lista-info">
+            <li>📧 contato@promocoessls.com.br</li>
+            <li>📞 (53) 3251-0000</li>
+            <li>💬 WhatsApp: (53) 99999-0000</li>
+            <li>📍 São Lourenço do Sul - RS</li>
+            <li>🕒 Seg a Sex, 8h às 18h</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/componentes.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/contato.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+/* MÓDULO 2 — PROMOÇÕES (Aluno 2) — também usado em Destaques */
+
+.contador { color: var(--cor-texto-suave); margin-bottom: var(--esp-3); font-size: .9rem; }
+
+.migalhas-escura { font-size: .85rem; color: var(--cor-texto-suave); margin-bottom: var(--esp-4); }
+
+.detalhe-promocao {
+  display: grid; grid-template-columns: 1fr 1fr; gap: var(--esp-5);
+  background: var(--cor-branco); border: 1px solid var(--cor-borda);
+  border-radius: var(--raio); box-shadow: var(--sombra); padding: var(--esp-4);
+}
+.detalhe-imagem { position: relative; border-radius: var(--raio); overflow: hidden; align-self: start; }
+.detalhe-imagem img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.detalhe-imagem .selo-desconto { font-size: 1.1rem; padding: 6px 16px; }
+
+.detalhe-info h1 { font-size: 1.9rem; margin: var(--esp-2) 0; }
+.detalhe-descricao { color: var(--cor-texto-suave); margin-bottom: var(--esp-4); }
+
+.caixa-preco {
+  background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: var(--raio);
+  padding: var(--esp-3) var(--esp-4); margin-bottom: var(--esp-4);
+}
+.caixa-preco .preco-por strong { font-size: 2rem; }
+.economia { color: var(--cor-sucesso); font-weight: 600; font-size: .9rem; }
+
+.denuncia summary { cursor: pointer; color: var(--cor-texto-suave); font-size: .9rem; }
+.denuncia .formulario { max-width: 360px; }
+
+@media (max-width: 800px) {
+  .detalhe-promocao { grid-template-columns: 1fr; padding: var(--esp-3); }
+  .detalhe-info h1 { font-size: 1.5rem; }
+  .detalhe-info .acoes .btn { flex: 1 1 100%; }
+}
